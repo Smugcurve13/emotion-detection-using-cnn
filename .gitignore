@@ -1,0 +1,6 @@
+.idea
+data
+venv
+test.ipynb
+*.pyc
+*.mp4
